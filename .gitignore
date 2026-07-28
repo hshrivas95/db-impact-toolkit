@@ -1,0 +1,15 @@
+# Generated database — rebuild with: python3 generate_data.py
+db_retirement.sqlite
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
