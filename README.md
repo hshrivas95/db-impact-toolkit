@@ -2,17 +2,17 @@
   
 App to size the impact of a plan change by sponsors
 
--- The Problem:
+## The Problem:
 
 Analyse the impact of plan sponsor changing the vesting schedule. How much population remains affected, the unvested amount surplus if forfeiture occurs and the quality of underlying data.
 
--- What it does:
+## What it does:
 
 1. The first step is to determine the affected population based on sponsors and the plans. | `sql/population_by_rule_change.sql`
 2. Based on the base population determined, how much unvested amount exists for this affected population and thus, how much of it is available to be reallocated to other uses if forfeiture occurs  | `sql/impact_summary.sql`
 3. Placing governance on top of this, the app also helps us to determine if there are any data gaps in the affected population which should be addressed before signing off on this.  | `sql/dq_gaps.sql`
 
--- Sample Output:
+## Sample Output:
 
 Scenario: a vesting-schedule change applying to Active participants hired on or after 2015-01-01. 332 participants across 14 plans fall in scope.
 
